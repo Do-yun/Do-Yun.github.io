@@ -37,9 +37,7 @@ header:
   <div>
     <b>SoundGlass: Wearable Glasses That Visualize Game Sounds for DHH* Gamers</b>
     <p style="margin: 0.3em 0 0; font-size: smaller; font-family: Montserrat, sans-serif;">* DHH: Deaf and Hard of Hearing</p>
-    <video controls muted playsinline preload="metadata" style="width: 100%; max-width: 480px; margin-top: 0.8em; border-radius: 8px;">
-      <source src="/assets/videos/SoundGlass_demo.mp4" type="video/mp4">
-    </video>
+    <p style="margin: 0.5em 0 0; font-size: smaller;"><a href="#soundglass-demo" class="demo-link" data-video="soundglass-demo-video"><i class="fas fa-play-circle"></i> See demo</a></p>
   </div>
 </div>
 
@@ -55,9 +53,7 @@ header:
   <div>
     <b>KioSight: Real-Time Kiosk Guide App</b>
     <p style="margin: 0.3em 0 0; font-size: smaller; font-family: Montserrat, sans-serif;">Just point your camera at the screen and ask.</p>
-    <video controls muted playsinline preload="metadata" style="height: 360px; max-width: 100%; margin-top: 0.8em; border-radius: 8px;">
-      <source src="/assets/videos/KioSight_demo.mp4" type="video/mp4">
-    </video>
+    <p style="margin: 0.5em 0 0; font-size: smaller;"><a href="#kiosight-demo" class="demo-link" data-video="kiosight-demo-video"><i class="fas fa-play-circle"></i> See demo</a></p>
   </div>
 </div>
 
@@ -73,6 +69,40 @@ header:
   Project summary here.
 </blockquote>
 -->
+
+#### <i class="fas fa-video"></i> Demos
+
+<div id="soundglass-demo" class="demo-block">
+  <p style="font-size: smaller; font-family: Montserrat, sans-serif; margin-bottom: 0.4em;"><b>SoundGlass</b></p>
+  <video id="soundglass-demo-video" controls playsinline preload="metadata" style="width: 100%; max-width: 720px; aspect-ratio: 16 / 9; display: block; margin: 0 auto; border-radius: 8px; background: #000;">
+    <source src="/assets/videos/SoundGlass_demo.mp4" type="video/mp4">
+  </video>
+</div>
+
+<div id="kiosight-demo" class="demo-block">
+  <p style="font-size: smaller; font-family: Montserrat, sans-serif; margin-bottom: 0.4em;"><b>KioSight</b></p>
+  <video id="kiosight-demo-video" controls playsinline preload="metadata" style="height: 70vh; max-height: 560px; max-width: 100%; aspect-ratio: 9 / 16; display: block; margin: 0 auto; border-radius: 8px; background: #000;">
+    <source src="/assets/videos/KioSight_demo.mp4" type="video/mp4">
+  </video>
+</div>
+
+<style>
+  .demo-block { scroll-margin-top: 80px; margin-bottom: 2em; }
+</style>
+
+<script>
+  document.querySelectorAll('.demo-link').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      var v = document.getElementById(a.dataset.video);
+      if (!v) return;
+      e.preventDefault();
+      v.parentElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      history.replaceState(null, '', a.getAttribute('href'));
+      setTimeout(function () { v.play().catch(function () {}); }, 400);
+    });
+  });
+</script>
+
 
 ---
 ## Publications
