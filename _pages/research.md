@@ -8,6 +8,11 @@ header:
   overlay_image: /assets/images/backgroundYS.jpeg
   overlay_filter: 0.2
 ---
+## Ongoing Research
+
+### Biomedical
+<span style="font-size: smaller; font-family: Montserrat, sans-serif;">Wireless and wearable biomedical systems</span>
+
 **A wireless mask-free capnography patch for ambulatory end-tidal CO2 and cardiopulmonary monitoring** 
 - <span style="font-size: smaller; font-family: Montserrat, sans-serif;">Yoojin Kang\*, Do Yun Park\*, Youngmin Sim, Gyurim Jang, Jun Yeong Kim, Kyeongha Kwon</span> 
 - <span style="font-size: smaller; font-family: Montserrat, sans-serif;">\* These authors contributed equally</span> 
@@ -15,6 +20,17 @@ header:
   Capnography provides critical respiratory information through end-tidal CO2 (EtCO2), which is the peak CO2 concentration at the end of the exhalation. However, conventional systems require stationary monitors, bulky tubing, and wired connections, limiting their use outside clinical settings. Here, we report a wireless, mask-free capnography system worn beneath the nose. The system enables real-time EtCO2 and respiratory rate monitoring and communicates with a smartphone via Bluetooth Low Energy for real-time display and logging. The compact, mask-free design and wireless connectivity expand the potential applications of conventional capnography beyond clinical environments, including chronic disease management and home-based sleep studies.
 </blockquote>
 
+<!-- 새 프로젝트 템플릿: 주석을 풀고 내용을 채우세요
+**Project Title**
+- <span style="font-size: smaller; font-family: Montserrat, sans-serif;">Authors or short description</span>
+<blockquote style="margin-left: 1.5em; padding-left: 1.5em; font-size: smaller;">
+  Project summary here.
+</blockquote>
+-->
+
+
+### HCI
+<span style="font-size: smaller; font-family: Montserrat, sans-serif;">Human-Computer Interaction with AI for accessibility</span>
 
 **SoundGlass** 
 - <span style="font-size: smaller; font-family: Montserrat, sans-serif;">Coming Soon!</span> 
@@ -31,6 +47,14 @@ header:
 
 <!--
   Have you ever walked into a store during regular hours, only to find it unexpectedly closed? Or waited in line at a restaurant, only to hear they've run out of ingredients? While most retailers strive to meet consumer demand, some deliberately introduce uncertainty in product availability and make the availability information unpredictable prior to a visit — a phenomenon we call 'unpredictable marketing.' This research project seeks to explain this seemingly irrational behavior of retailers. Through analytical modeling, we find that unpredictable marketing can signal good quality when product availability falls within an intermediate range and search cost is sufficiently low relative to the product utility. Specifically, it is better-off for high-quality firm to credibly signal its good quality through unpredictable marketing at the cost of losing some demand because there are sufficient consumers who highly value the high-quality product enought to tolerate unpredictability. The low-quality firm, on the other hand, cannot mimic this strategy because few customers would risk unpredictability for the low-quality product. Our findings suggest that unpredictable marketing can be an effective strategy under specific conditions despite the risk of missing out on some demands.
+</blockquote>
+-->
+
+<!-- 새 프로젝트 템플릿: 주석을 풀고 내용을 채우세요
+**Project Title**
+- <span style="font-size: smaller; font-family: Montserrat, sans-serif;">Authors or short description</span>
+<blockquote style="margin-left: 1.5em; padding-left: 1.5em; font-size: smaller;">
+  Project summary here.
 </blockquote>
 -->
 
