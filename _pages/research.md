@@ -10,7 +10,7 @@ header:
 ---
 ## Ongoing Research
 
-### Biomedical
+### <i class="fas fa-heartbeat" style="color:#e05a5a;"></i> Biomedical
 <span style="font-size: smaller; font-family: Montserrat, sans-serif;">Wireless and wearable biomedical systems</span>
 
 **A wireless mask-free capnography patch for ambulatory end-tidal CO2 and cardiopulmonary monitoring** 
@@ -29,7 +29,7 @@ header:
 -->
 
 
-### HCI
+### <i class="fas fa-glasses" style="color:#3b7dd8;"></i> HCI
 <span style="font-size: smaller; font-family: Montserrat, sans-serif;">Human-Computer Interaction with AI for accessibility</span>
 
 **SoundGlass** 
