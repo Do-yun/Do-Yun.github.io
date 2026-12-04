@@ -37,13 +37,7 @@ header:
   <div>
     <b>SoundGlass: Wearable Glasses That Visualize Game Sounds for DHH* Gamers</b>
     <p style="margin: 0.3em 0 0; font-size: smaller; font-family: Montserrat, sans-serif;">* DHH: Deaf and Hard of Hearing</p>
-    <p style="margin: 0.5em 0 0; font-size: smaller;"><a href="#" class="demo-toggle" data-target="soundglass-demo"><i class="fas fa-play-circle"></i> See demo</a></p>
   </div>
-</div>
-<div id="soundglass-demo" class="demo-panel" style="display: none; margin: -0.5em 0 2em;">
-  <video controls playsinline preload="none" style="width: 100%; max-width: 720px; aspect-ratio: 16 / 9; display: block; margin: 0 auto; border-radius: 8px; background: #000;">
-    <source src="/assets/videos/SoundGlass_demo.mp4" type="video/mp4">
-  </video>
 </div>
 
 <!--
@@ -58,13 +52,7 @@ header:
   <div>
     <b>KioSight: Real-Time Kiosk Guide App</b>
     <p style="margin: 0.3em 0 0; font-size: smaller; font-family: Montserrat, sans-serif;">Just point your camera at the screen and ask.</p>
-    <p style="margin: 0.5em 0 0; font-size: smaller;"><a href="#" class="demo-toggle" data-target="kiosight-demo"><i class="fas fa-play-circle"></i> See demo</a></p>
   </div>
-</div>
-<div id="kiosight-demo" class="demo-panel" style="display: none; margin: -0.5em 0 2em;">
-  <video controls playsinline preload="none" style="height: 70vh; max-height: 560px; max-width: 100%; aspect-ratio: 9 / 16; display: block; margin: 0 auto; border-radius: 8px; background: #000;">
-    <source src="/assets/videos/KioSight_demo.mp4" type="video/mp4">
-  </video>
 </div>
 
 <!--
@@ -82,20 +70,6 @@ header:
 
 
 
-
-<script>
-  document.querySelectorAll('.demo-toggle').forEach(function (a) {
-    a.addEventListener('click', function (e) {
-      e.preventDefault();
-      var panel = document.getElementById(a.dataset.target);
-      var video = panel.querySelector('video');
-      var open = panel.style.display !== 'none';
-      panel.style.display = open ? 'none' : 'block';
-      a.innerHTML = open ? '<i class="fas fa-play-circle"></i> See demo' : '<i class="fas fa-times-circle"></i> Hide demo';
-      if (open) { video.pause(); } else { video.play().catch(function () {}); }
-    });
-  });
-</script>
 
 ---
 ## Publications
