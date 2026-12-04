@@ -32,8 +32,13 @@ header:
 ### <i class="fas fa-glasses" style="color:#3b7dd8;"></i> HCI
 <span style="font-size: smaller; font-family: Montserrat, sans-serif;">Human-Computer Interaction with AI for accessibility</span>
 
-**SoundGlass** 
-- <span style="font-size: smaller; font-family: Montserrat, sans-serif;">Coming Soon!</span> 
+<div style="display: flex; gap: 1.5em; align-items: center; margin-bottom: 1.5em;">
+  <img src="/assets/images/SoundGlass.png" alt="SoundGlass" style="width: 180px; flex-shrink: 0; border-radius: 8px;">
+  <div>
+    <b>SoundGlass: Wearable Glasses That Visualize Game Sounds for DHH* Gamers</b>
+    <p style="margin: 0.3em 0 0; font-size: smaller; font-family: Montserrat, sans-serif;">* DHH: Deaf and Hard of Hearing</p>
+  </div>
+</div>
 
 <!--
 - <span style="font-size: smaller; font-family: Montserrat, sans-serif;">Chanoho Park, <b>Do Yun Park</b>, Haohui Zhang, Da Som Yang, Catherine R. Redden, Seonggwang Yoo, Tae Wan Park, Mingyu Zhou, Jae-Young Yoo, Youngmin Sim, Abraham Vazquez-Guardado, Seung Yun Heo, Raudel Avila, Zhao-Bang Hou, Jiwon Kim, Hak-Young Ahn, Youngdo Kim, Seyong Oh, Jae-Hwan Kim, Jason Baek, Anthony Banks, Aimen F. Shaaban, Yonggang Huang, Kyeongha Kwon, John A. Rogers</span> <br>
@@ -42,8 +47,13 @@ header:
 </blockquote>
 -->
 
-**KioSight** <br>
-- <span style="font-size: smaller; font-family: Montserrat, sans-serif;">Coming Soon! </span>
+<div style="display: flex; gap: 1.5em; align-items: center; margin-bottom: 1.5em;">
+  <img src="/assets/images/KioSight.png" alt="KioSight" style="width: 180px; flex-shrink: 0; border-radius: 8px;">
+  <div>
+    <b>KioSight: Real-Time Kiosk Guide App</b>
+    <p style="margin: 0.3em 0 0; font-size: smaller; font-family: Montserrat, sans-serif;">Just point your camera at the screen and ask.</p>
+  </div>
+</div>
 
 <!--
   Have you ever walked into a store during regular hours, only to find it unexpectedly closed? Or waited in line at a restaurant, only to hear they've run out of ingredients? While most retailers strive to meet consumer demand, some deliberately introduce uncertainty in product availability and make the availability information unpredictable prior to a visit — a phenomenon we call 'unpredictable marketing.' This research project seeks to explain this seemingly irrational behavior of retailers. Through analytical modeling, we find that unpredictable marketing can signal good quality when product availability falls within an intermediate range and search cost is sufficiently low relative to the product utility. Specifically, it is better-off for high-quality firm to credibly signal its good quality through unpredictable marketing at the cost of losing some demand because there are sufficient consumers who highly value the high-quality product enought to tolerate unpredictability. The low-quality firm, on the other hand, cannot mimic this strategy because few customers would risk unpredictability for the low-quality product. Our findings suggest that unpredictable marketing can be an effective strategy under specific conditions despite the risk of missing out on some demands.
