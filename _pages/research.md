@@ -32,11 +32,14 @@ header:
 ### <i class="fas fa-glasses" style="color:#3b7dd8;"></i> HCI
 <span style="font-size: smaller; font-family: Montserrat, sans-serif;">Human-Computer Interaction with AI for accessibility</span>
 
-<div style="display: flex; gap: 1.5em; align-items: center; margin-bottom: 1.5em;">
+<div style="display: flex; gap: 1.5em; align-items: flex-start; margin-bottom: 1.5em;">
   <img src="/assets/images/SoundGlass.png" alt="SoundGlass" style="width: 180px; flex-shrink: 0; border-radius: 8px;">
   <div>
     <b>SoundGlass: Wearable Glasses That Visualize Game Sounds for DHH* Gamers</b>
     <p style="margin: 0.3em 0 0; font-size: smaller; font-family: Montserrat, sans-serif;">* DHH: Deaf and Hard of Hearing</p>
+    <video controls muted playsinline preload="metadata" style="width: 100%; max-width: 480px; margin-top: 0.8em; border-radius: 8px;">
+      <source src="/assets/videos/SoundGlass_demo.mp4" type="video/mp4">
+    </video>
   </div>
 </div>
 
@@ -47,11 +50,14 @@ header:
 </blockquote>
 -->
 
-<div style="display: flex; gap: 1.5em; align-items: center; margin-bottom: 1.5em;">
+<div style="display: flex; gap: 1.5em; align-items: flex-start; margin-bottom: 1.5em;">
   <img src="/assets/images/KioSight.png" alt="KioSight" style="width: 180px; flex-shrink: 0; border-radius: 8px;">
   <div>
     <b>KioSight: Real-Time Kiosk Guide App</b>
     <p style="margin: 0.3em 0 0; font-size: smaller; font-family: Montserrat, sans-serif;">Just point your camera at the screen and ask.</p>
+    <video controls muted playsinline preload="metadata" style="height: 360px; max-width: 100%; margin-top: 0.8em; border-radius: 8px;">
+      <source src="/assets/videos/KioSight_demo.mp4" type="video/mp4">
+    </video>
   </div>
 </div>
 
